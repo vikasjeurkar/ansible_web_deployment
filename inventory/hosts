@@ -1,0 +1,8 @@
+[webservers]
+web1 ansible_host=51.20.6.213
+web2 ansible_host=13.60.21.194
+
+[webservers:vars]
+ansible_user=ubuntu
+ansible_ssh_private_key_file=/home/jeurkar-home/ansible_project/ansible_key.pem
+ansible_python_interpreter=/usr/bin/python3
